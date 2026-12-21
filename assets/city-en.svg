@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Animated city of GitHub contributions: 1222 in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-label="Animated city of GitHub contributions: 1220 in the last year">
 <defs>
 <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070d"/><stop offset="0.55" stop-color="#0d1a33"/><stop offset="1" stop-color="#05070d"/></linearGradient>
 <radialGradient id="o1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.45"/><stop offset="0.6" stop-color="#58a6ff" stop-opacity="0.1"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></radialGradient>
@@ -212,7 +212,7 @@
 <rect y="524" width="960" height="36" fill="#05070d" opacity="0.85"/>
 <line x1="0" y1="524" x2="960" y2="524" stroke="url(#line)" stroke-opacity="0.6"/>
 <text x="32" y="42" font-family="Consolas,monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#58a6ff" paint-order="stroke" stroke="#05070d" stroke-opacity="0.85" stroke-width="4">CONTRIBUTION.CITY<tspan dx="14" font-weight="400" letter-spacing="0" font-size="13" fill="#9ecbff">&gt; each building is a week</tspan></text>
-<text x="928" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#e6f1ff" paint-order="stroke" stroke="#05070d" stroke-opacity="0.85" stroke-width="4">1222 contributions in the last year</text>
+<text x="928" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#e6f1ff" paint-order="stroke" stroke="#05070d" stroke-opacity="0.85" stroke-width="4">1220 contributions in the last year</text>
 <text x="32" y="546" font-family="Consolas,monospace" font-size="12" fill="#9ecbff" fill-opacity="0.8">GitHub data, updated daily by a GitHub Action</text>
 </g>
 <rect x="1" y="1" width="958" height="558" rx="18" fill="none" stroke="#58a6ff" stroke-opacity="0.5" stroke-width="1.5"/>
