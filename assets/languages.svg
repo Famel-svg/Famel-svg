@@ -14,12 +14,12 @@
   <text x="28" y="78" fill="#58a6ff" font-family="Consolas,monospace" font-size="15">$ linguist --top 6</text>
   <rect x="28.0" y="94" width="177.8" height="10" fill="#A97BFF"/>
   <rect x="205.8" y="94" width="123.9" height="10" fill="#b07219"/>
-  <rect x="329.8" y="94" width="68.8" height="10" fill="#3572A5"/>
-  <rect x="398.6" y="94" width="19.0" height="10" fill="#f1e05a"/>
+  <rect x="329.7" y="94" width="68.8" height="10" fill="#3572A5"/>
+  <rect x="398.5" y="94" width="19.1" height="10" fill="#f1e05a"/>
   <rect x="417.6" y="94" width="13.6" height="10" fill="#dea584"/>
   <rect x="431.1" y="94" width="10.9" height="10" fill="#3178c6"/>
   <circle cx="34" cy="129" r="5" fill="#A97BFF"/>
-  <text x="48" y="134" fill="#e6f1ff" font-family="Consolas,monospace" font-size="15">Kotlin <tspan fill="#9ecbff">43.0%</tspan></text>
+  <text x="48" y="134" fill="#e6f1ff" font-family="Consolas,monospace" font-size="15">Kotlin <tspan fill="#9ecbff">42.9%</tspan></text>
   <circle cx="248" cy="129" r="5" fill="#b07219"/>
   <text x="262" y="134" fill="#e6f1ff" font-family="Consolas,monospace" font-size="15">Java <tspan fill="#9ecbff">29.9%</tspan></text>
   <circle cx="34" cy="157" r="5" fill="#3572A5"/>
